@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DurableAgentWorkflowsPolicyBoundedExecution/DurableAgentWorkflowsPolicyBoundedExecution.csproj" />
+  <Project Path="DurableAgentWorkflowsPolicyBoundedExecution.Tests/DurableAgentWorkflowsPolicyBoundedExecution.Tests.csproj" />
+</Solution>
